@@ -35,6 +35,10 @@ jobs:
         run: |
           uv run tools/generate_docs.py nominations-*.json --output-dir docs
 
+      - name: Add converter page
+        run: |
+          cp -r web docs/convert
+
       - name: Setup Pages
         uses: actions/configure-pages@v3
 

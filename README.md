@@ -6,6 +6,13 @@ JSON schemas for Hugo Awards voting statistics data.
 
  * [2026-08](https://ajanuary.github.io/hugo-nomination-stats-schema/nominations-2026-08/) [DRAFT]
 
+## Converter
+
+The [nomination statistics converter](https://ajanuary.github.io/hugo-nomination-stats-schema/convert/) is a
+browser-based tool for turning a nomination statistics JSON file into CSV, HTML, or XLSX, without installing
+anything. It's a web version of the `generate_csv.py`/`generate_html.py`/`generate_xlsx.py` scripts below; the
+conversion happens entirely in your browser, nothing is uploaded anywhere.
+
 ## Goal
 
 The goal of this project is to establish a common format that can be used to consume the nomination statistics for

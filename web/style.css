@@ -1,0 +1,65 @@
+body {
+  font-family: system-ui, sans-serif;
+  color: #111;
+  background: #fff;
+  max-width: 40em;
+  margin: 2em auto;
+  padding: 0 1em;
+  line-height: 1.4;
+}
+
+a {
+  color: #111;
+}
+
+a:visited {
+  color: #444;
+}
+
+#dropzone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 12em;
+  border: 2px dashed #999;
+  border-radius: 4px;
+  text-align: center;
+  cursor: pointer;
+  color: #444;
+}
+
+#dropzone:hover,
+#dropzone:focus-visible {
+  border-color: #555;
+  color: #111;
+}
+
+#dropzone.dragover {
+  border-color: #111;
+  border-style: solid;
+  background: #f5f5f5;
+  color: #111;
+}
+
+#dropzone p {
+  margin: 0;
+  pointer-events: none;
+}
+
+#status {
+  font-weight: bold;
+}
+
+#status.error {
+  color: #900;
+}
+
+#downloads {
+  padding-left: 1.2em;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #999;
+  margin: 2em 0 1em;
+}

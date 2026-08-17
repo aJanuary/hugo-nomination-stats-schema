@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hugo Nomination Statistics Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Hugo Nomination Statistics Converter</h1>
+<p>
+  Converts a nomination statistics JSON file into CSV, HTML, and XLSX.
+</p>
+
+<div id="dropzone" tabindex="0">
+  <p>Drop JSON file here, or click to choose</p>
+  <input type="file" id="file-input" accept="application/json,.json" hidden>
+</div>
+
+<p id="status"></p>
+
+<ul id="downloads" hidden>
+  <li><a id="download-csv" download>CSV (.zip)</a></li>
+  <li><a id="download-html" download>HTML</a></li>
+  <li><a id="download-xlsx" download>Excel Spreadsheet (.xslx)</a></li>
+</ul>
+
+<hr>
+<p><a href="https://github.com/aJanuary/hugo-nomination-stats-schema">Source on GitHub</a></p>
+
+<script src="vendor/fflate.min.js"></script>
+<script src="csv.js"></script>
+<script src="html.js"></script>
+<script src="xlsx.js"></script>
+<script src="converter.js"></script>
+</body>
+</html>
