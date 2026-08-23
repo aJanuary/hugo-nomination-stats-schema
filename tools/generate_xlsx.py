@@ -163,7 +163,7 @@ def render_category_sheet(sheet, category, sheet_index):
             cell = sheet.cell(
                 row=row,
                 column=column,
-                value=f"={entry['scaledPoints']}/{SCALED_POINTS_DENOMINATOR}",
+                value=entry["scaledPoints"] / SCALED_POINTS_DENOMINATOR,
             )
             cell.number_format = "0.00"
             cell.alignment = RIGHT_ALIGN
